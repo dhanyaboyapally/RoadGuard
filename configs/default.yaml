@@ -1,0 +1,25 @@
+data:
+  train_csv: "data/train.csv"
+  val_csv: "data/val.csv"
+  root_dir: "data/videos"
+  clip_len: 16       # Number of frames per clip
+  frame_interval: 4  # Temporal stride (sample every k-th frame)
+  batch_size: 8
+  num_workers: 4
+  img_size: 224      # Spatial size (H, W)
+
+model:
+  backbone: "r3d_18" # Options: r3d_18, mc3_18, r2plus1d_18
+  pretrained: true
+  num_classes: 1     # 1 for regression (risk score 0-1) or binary classification
+  dropout: 0.5
+
+training:
+  epochs: 20
+  lr: 3.0e-4
+  weight_decay: 1.0e-4
+  save_dir: "checkpoints"
+  log_dir: "logs"
+  log_every: 10
+  val_every: 1
+  seed: 42

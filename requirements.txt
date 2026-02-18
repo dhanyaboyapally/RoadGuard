@@ -1,0 +1,16 @@
+torch>=2.0.0
+torchvision>=0.15.0
+av
+numpy
+pandas
+scikit-learn
+tqdm
+tensorboard
+opencv-python-headless
+PyYAML
+matplotlib
+seaborn
+jupyterlab
+streamlit
+plotly
+av

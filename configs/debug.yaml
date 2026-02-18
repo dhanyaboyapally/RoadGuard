@@ -1,0 +1,25 @@
+data:
+  train_csv: "data/train.csv"
+  val_csv: "data/val.csv"
+  root_dir: "data/videos"
+  clip_len: 8
+  frame_interval: 2
+  batch_size: 2
+  num_workers: 0 # easier for debugging/local run
+  img_size: 112  # smaller for speed
+
+model:
+  backbone: "r3d_18"
+  pretrained: false # faster to init
+  num_classes: 1
+  dropout: 0.5
+
+training:
+  epochs: 1
+  lr: 0.001
+  weight_decay: 0.0
+  save_dir: "checkpoints"
+  log_dir: "logs"
+  log_every: 1
+  val_every: 1
+  seed: 42

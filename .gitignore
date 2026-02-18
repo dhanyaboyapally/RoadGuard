@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data
+data/
+*.mp4
+*.npy
+
+# Model Checkpoints
+checkpoints/
+*.pth
+
+# Logs
+logs/
+runs/
+.DS_Store
+
+# Virtual Env
+venv/
+env/
+.env
+
+# IDE
+.vscode/
+.idea/
